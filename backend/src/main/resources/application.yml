@@ -1,0 +1,21 @@
+spring:
+  application: { name: business-erp }
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:54329/business_erp}
+    username: ${DB_USERNAME:erp_runtime}
+    password: ${DB_PASSWORD:local-only-placeholder}
+    hikari: { maximum-pool-size: 4, minimum-idle: 1, connection-timeout: 5000, idle-timeout: 300000, max-lifetime: 1500000 }
+  jpa: { open-in-view: false, hibernate: { ddl-auto: validate } }
+  flyway:
+    enabled: ${FLYWAY_ENABLED:false}
+    # Necessário antes da criação do flyway_schema_history; removê-lo só com callback comprovado.
+    init-sqls: SET ROLE erp_owner
+    schemas: app
+    create-schemas: false
+    url: ${FLYWAY_URL:${DB_URL:jdbc:postgresql://localhost:54329/business_erp}}
+    user: ${FLYWAY_USER:erp_migrator}
+    password: ${FLYWAY_PASSWORD:local-only-placeholder}
+management:
+  endpoints: { web: { exposure: { include: health } } }
+  endpoint: { health: { probes: { enabled: true } } }
+  tracing: { sampling: { probability: 0.0 } }
