@@ -1,0 +1,12 @@
+{
+  "name": "business-erp",
+  "private": true,
+  "packageManager": "pnpm@11.25.0",
+  "engines": { "node": ">=24 <25", "pnpm": ">=11 <12" },
+  "scripts": {
+    "dev": "pnpm --filter @business-erp/web dev",
+    "build": "pnpm -r build",
+    "test": "pnpm -r test",
+    "storybook": "pnpm --filter @business-erp/ui storybook"
+  }
+}

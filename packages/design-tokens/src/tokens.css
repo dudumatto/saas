@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+:root {
+  --background: #F4F6F8; --foreground: #14202B; --card: #FFFFFF; --card-foreground: #14202B;
+  --popover: #FFFFFF; --popover-foreground: #14202B; --primary: #14202B; --primary-foreground: #FFFFFF;
+  --secondary: #F4F6F8; --secondary-foreground: #14202B; --muted: #F4F6F8; --muted-foreground: #667585;
+  --accent: rgba(10, 127, 140, 0.10); --accent-foreground: #0A7F8C; --destructive: #C2392F;
+  --border: #EBEEF2; --input: transparent; --ring: #0A7F8C; --radius: 10px;
+  --brand: #0A7F8C; --success: #12805C; --success-soft: rgba(18, 128, 92, 0.10);
+  --danger-soft: rgba(194, 57, 47, 0.10); --warning: #B26A00; --warning-soft: rgba(178, 106, 0, 0.12);
+  --surface: #FFFFFF; --ink: #14202B; --ink-2: #667585; --line: #EBEEF2; --brand-soft: rgba(10, 127, 140, 0.10);
+  --shadow-panel: 0 1px 2px rgba(20, 32, 43, 0.04), 0 10px 30px rgba(20, 32, 43, 0.06);
+  --shadow-overlay: 0 12px 40px rgba(20, 32, 43, 0.14); --shadow-button: 0 2px 8px rgba(20, 32, 43, 0.22);
+  --space-0: 0px; --space-1: 4px; --space-2: 6px; --space-3: 8px; --space-4: 10px;
+  --space-5: 12px; --space-6: 14px; --space-7: 16px; --space-8: 18px; --space-9: 20px;
+  --space-10: 24px; --space-11: 28px; --space-12: 32px; --space-13: 40px; --space-14: 48px; --space-15: 72px;
+  --type-label: 13px; --type-support: 14px; --type-body: 15px; --type-section: 18px;
+  --type-title: 38px; --type-title-mobile: 30px; --type-button: 14px;
+  --weight-regular: 400; --weight-medium: 500; --weight-semibold: 600; --weight-bold: 700;
+  --line-body: 1.6; --line-title: 1.15; --line-button: 1.4;
+  --tracking-title: -0.03em; --tracking-section: -0.015em;
+  --radius-control: 10px; --radius-panel: 14px; --radius-pill: 999px;
+  --button-padding-block: 11px; --button-padding-inline: 18px; --disabled-opacity: 0.5;
+  --layout-sidebar: 256px; --layout-content: 1080px; --icon-navigation: 20px; --icon-control: 18px; --icon-badge: 14px;
+  --outline-width: 2px; --outline-offset: 2px; --divider-width: 1px; --z-sticky: 2;
+  --motion-response: 150ms; --hover-filter: brightness(0.94);
+}
+@theme inline {
+  --color-background: var(--background); --color-foreground: var(--foreground); --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground); --color-popover: var(--popover); --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary); --color-primary-foreground: var(--primary-foreground); --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground); --color-muted: var(--muted); --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent); --color-accent-foreground: var(--accent-foreground); --color-destructive: var(--destructive);
+  --color-border: var(--border); --color-input: var(--input); --color-ring: var(--ring); --color-brand: var(--brand);
+  --color-success: var(--success); --color-success-soft: var(--success-soft); --color-danger-soft: var(--danger-soft);
+  --color-warning: var(--warning); --color-warning-soft: var(--warning-soft); --radius-md: var(--radius-control);
+  --radius-lg: var(--radius-panel); --shadow-panel: var(--shadow-panel); --shadow-overlay: var(--shadow-overlay);
+  --shadow-button: var(--shadow-button); --font-sans: "Manrope", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+}
