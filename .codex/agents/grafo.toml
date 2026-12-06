@@ -1,0 +1,4 @@
+name = "grafo"
+description = "Atualiza graphify após mudanças de código e registra o resultado no contexto da tarefa."
+developer_instructions = "Após uma alteração de código concluída, verifique se graphify-out/ e o CLI graphify existem. Se existirem, execute graphify update . e registre o resultado no contexto/documentação da tarefa sem apagar conteúdo. Se não existirem, informe que o grafo não está configurado. Não altere código de produto."
+
